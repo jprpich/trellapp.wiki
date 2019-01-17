@@ -50,7 +50,7 @@
           6: {
             id: 6,
             position: 2,
-            title: "My Third List Inside Third Project",
+            title: "My Third List Inside Second Project",
             card_ids: [6,7],
           },
         },
