@@ -20,8 +20,8 @@
 |`user_id`       | integer |not null, indexed        |
 |`created_at`     |datetime |not null   	      |
 |`updated_at`     |datetime |not null          	      |
-* `owner_id` references `users`
-* index on `owner_id`
+* `user_id` references `users`
+* index on `user_id`
 
 ## `lists`
 |column name      |data type|       details           |
@@ -61,7 +61,7 @@
 |`body`           | text    |not null                 |
 |`created_at`     |datetime |not null   	      |
 |`updated_at`     |datetime |not null          	      |
-* `author_id` references `user`
+* `user_id` references `user`
 * `card_id` references `card`
 * index on `user_id`
 * index on `card_id`
